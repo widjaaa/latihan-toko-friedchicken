@@ -1,0 +1,93 @@
+[
+    {
+        "cabang": "Bekasi",
+        "dada": null,
+        "paha": null,
+        "nasi": null,
+        "speedfry": null
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "speedfry": null
+    },
+    {
+        "cabang": null,
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "speedfry": null
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "teknik": "Normal"
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": "2",
+        "paha": "2",
+        "nasi": "2",
+        "teknik": "Normal"
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": "2",
+        "paha": "3",
+        "nasi": "4",
+        "teknik": "Normal"
+    },
+    {
+        "cabang": "Cikarang",
+        "dada": "2",
+        "paha": "3",
+        "nasi": "4",
+        "teknik": "Normal"
+    },
+    {
+        "cabang": "Bogor",
+        "dada": "2",
+        "paha": "3",
+        "nasi": "4",
+        "teknik": "Speedfry"
+    },
+    {
+        "cabang": null,
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "teknik": "Normal"
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "teknik": "Normal"
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "teknik": "Speedfry"
+    },
+    {
+        "cabang": "Bekasi",
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "teknik": "Speedfry"
+    },
+    {
+        "cabang": "Cikarang",
+        "dada": "1",
+        "paha": "1",
+        "nasi": "1",
+        "teknik": "Speedfry"
+    }
+]
